@@ -1,0 +1,23 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific SDK paths & signing keys
+local.properties
+*.jks
+*.keystore
+
+# Packaged artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
